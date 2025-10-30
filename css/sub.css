@@ -1,0 +1,69 @@
+.header {
+  position: relative;
+  width: 1920px;
+  height: 199px;
+  background-color: #ffffff;
+}
+.logo {
+  position: absolute;
+  left: 283px;
+  top: 73px;
+  width: 144px;
+  height: 28px;
+}
+.gnb {
+  position: absolute;
+  left: 773px;
+  top: 78px;
+}
+.gnb ul {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+  margin: 0;
+  padding: 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: #111111;
+}
+
+.searchs {
+  position: absolute;
+  left: 1404px;
+  top: 67px;
+  width: 406px;
+  height: 57px;
+}
+
+.banner {
+  position: relative;
+  width: 1920px;
+  height: 1460px;
+  top: 50px;
+}
+.banner-img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1460px;
+  object-fit: cover;
+}
+.banner-title {
+  position: absolute;
+  left: 504px;
+  top: 470px;
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 700;
+  font-size: 70px;
+  color: #ffffff;
+}
+.banner-subtitle {
+  position: absolute;
+  left: 504px;
+  top: 590px;
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 700;
+  font-size: 50px;
+  color: #ffffff;
+}
